@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+Client/node_modules/
+Server/node_modules/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+Client/.env
+Server/.env
+
+# Build output
+Client/dist/
+Client/dist-ssr/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Vite / cache
+Client/.vite/
+*.local
